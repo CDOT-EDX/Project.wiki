@@ -3,7 +3,7 @@
 This is my story of digging into developing an Image Mapped Input that can support a more detailed "map" by accepting multiple "rectangle" elements with attributes for order clicked / time clicked and so on.
 Where stuff is when it comes to Xmodules
 
-The Image Mapped Input stuff is found under the Xmodule "Capa": ~/edx-platform/common/lib/capa/capa/
+The Image Mapped Input stuff is found under the Xmodule "Capa": ~/edx-platform/common/lib/capa/capa/ (python code and templates)
 
 However, all JavaScript related code is here: ~/edx-platform/common/lib/xmodule/xmodule/js/src/capa/ (client side javascript)
 
