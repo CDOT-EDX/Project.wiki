@@ -5,7 +5,7 @@ Where stuff is when it comes to Xmodules
 
 The Image Mapped Input stuff is found under the Xmodule "Capa": ~/edx-platform/common/lib/capa/capa/
 
-However, all JavaScript related code is here: ~/edx-platform/common/lib/xmodule/xmodule/js/src/capa/ (clickHandler)
+However, all JavaScript related code is here: ~/edx-platform/common/lib/xmodule/xmodule/js/src/capa/ (client side javascript)
 
 *** The server needs to be restarted for these changes to take effect ***
 
