@@ -11,7 +11,7 @@ However, all JavaScript related code is here: ~/edx-platform/common/lib/xmodule/
 
 # Progress so far
 
-At this point, I am allowing for multiple answers (multiple green dots to be placed with their order number written on them) and the time of the dots placed to be recorded to later calculate the the time difference and order in which they were placed.
+At this point, I am allowing for multiple answers (multiple green dots to be placed with their order number written on them) to be placed on multiple Image Mapped Inputs on one page, and the time of the dots placed to be recorded to later calculate the the time difference and order in which they were placed.
 
 # TODOs + Working on now
 
