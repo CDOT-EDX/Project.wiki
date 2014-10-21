@@ -20,17 +20,17 @@ The new structure of the XML markdown for an ImageMappedInput that I'm leaning t
 ***
 
 > <imageinput src="somePicture.jpg" width="600" height="400" limit="3" canClear="true">
-     <rectangle posStart="10,10" posEnd="20,20" order="0" />
-     <rectangle posStart="30,10" posEnd="30,20" order="2" />
-     <rectangle posStart="10,50" posEnd="30,50" order="1" />
-     <rectangle posStart="100,200" posEnd="300,400" order="3" />
- </imageinput>
+>      <rectangle posStart="10,10" posEnd="20,20" order="0" />
+>      <rectangle posStart="30,10" posEnd="30,20" order="2" />
+>      <rectangle posStart="10,50" posEnd="30,50" order="1" />
+>      <rectangle posStart="100,200" posEnd="300,400" order="3" />
+>  </imageinput>
 
-`<!-- where limit - the max number of green dots a user can place
-           canClear - a boolean of enabling/disabling a 'Clear' button
-	   order - the order in which the correct answer should be (need to check to see if the user is unable to see this)
-           posStart - the x,y coordinates for the start of the rectangle
-	   posEnd - the x,y coordinates for the end of the rectangle
--->`
+> <!-- where limit - the max number of green dots a user can place
+>            canClear - a boolean of enabling/disabling a 'Clear' button
+> 	   order - the order in which the correct answer should be (need to check to see if the user is unable to see this)
+>            posStart - the x,y coordinates for the start of the rectangle
+> 	   posEnd - the x,y coordinates for the end of the rectangle
+> -->
 
 The order in which the dots were placed can be determined by the difference in the time, thus I don't see a need for creating another attribute or variable for this.
