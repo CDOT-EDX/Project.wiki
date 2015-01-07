@@ -4,7 +4,7 @@ A good resource on this is found from the edX github page here: https://github.c
 The most important part of this article is located here: https://github.com/edx/edx-platform/wiki/Installing-a-new-XBlock#install--update-a-xblock  
 
 *** Note that doing using the "--upgrade" option will upgrade all the packages required for the XBlock as well and might break the edX installation thus   
-*DO NOT USE THE `--upgrade` OPTION!*
+**DO NOT USE THE `--upgrade` OPTION!**
 
 ## Reinstalling an XBlock
 Instead you can use these commands:
