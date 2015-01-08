@@ -24,4 +24,4 @@ The main variables to keep in mind when checking to see if all variables are cha
 If you find other defaults that need to be changed and configured or a better way to do this, feel free to add more information here.
 
 Now all that is left is to restart the server, manually compile the assets and restart the server again.  
-Refer to the **"Installing and Reinstalling Xblocks"** for steps to restart the edxapp and compiling assets located [here](https://github.com/CDOT-EDX/Project/wiki/Installing-&-Reinstalling-XBlocks-on-Production-(Full-Stack)-Server-of-edX)
+Refer to the **"Installing and Reinstalling XBlocks"** for steps to restart the edxapp and compiling assets, located [here](https://github.com/CDOT-EDX/Project/wiki/Installing-&-Reinstalling-XBlocks-on-Production-(Full-Stack)-Server-of-edX)
