@@ -17,4 +17,5 @@ and that should do the trick. After this, you should restart the edxapp, command
 
 as well as recompile the assets, commands found here: https://github.com/edx/configuration/wiki/edX-Managing-the-Full-Stack#compile-assets-manually  
 
+This step is very useful when you have modified the XBlock and want the new features to start working in the Production Stack
 Hope this helps, let me know if there are any issues
