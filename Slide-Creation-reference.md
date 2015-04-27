@@ -14,5 +14,8 @@
             pause
             replay
             next
+        courseControls
+            back
+            continue
     timer
     
