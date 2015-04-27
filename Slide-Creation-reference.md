@@ -1,4 +1,4 @@
-**** Slide class properties:
+#### Slide class properties:
     type
     options
     activeIndex
