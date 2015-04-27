@@ -8,5 +8,11 @@
     slideAudios
     slideHasListened
     slideElements
+        slideControls
+            previous
+            play
+            pause
+            replay
+            next
     timer
     
