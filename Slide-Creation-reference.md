@@ -1,4 +1,5 @@
 `Slide class properties:`
+
     type
     options
     activeIndex
