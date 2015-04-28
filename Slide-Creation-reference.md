@@ -23,8 +23,8 @@
         (bool array)
     slideElements
         content
-            title
-            innerContent
+            title ("#slideTitle")
+            innerContent ("#slideInner")
             ...
         slideControls
             previous
