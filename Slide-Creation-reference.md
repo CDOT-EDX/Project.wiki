@@ -1,6 +1,6 @@
 Slide class methods:
     
-    constructor
+    constructor()
     _initSimple()
     buildTitle()
     buildAvatars()
