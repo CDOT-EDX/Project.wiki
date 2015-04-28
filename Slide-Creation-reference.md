@@ -53,6 +53,7 @@ or
                      second: 1 // which second of the audio should trigger this to appear,
                      callback: function(){} // a piece of custom code that you want to execute possibly
                      // we can use this for animating the svgs or any other actions that require code
+                     // it will be executed on that second of that audio
                    },
                    [ 
                      "firstAudio", // no extension necessary
