@@ -24,7 +24,7 @@
     slideElements
         content
             title
-            main?
+            innerContent
             ...
         slideControls
             previous
