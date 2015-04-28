@@ -22,6 +22,10 @@
     slideHasListened
         (bool array)
     slideElements
+        content
+            title
+            main?
+            ...
         slideControls
             previous
             play
