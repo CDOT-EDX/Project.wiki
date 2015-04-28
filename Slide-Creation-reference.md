@@ -34,6 +34,9 @@
 In order to initialize a slide, the following syntax can be used:
 
     var anySlide = new AVIATION.common.Slide();
+    // this used all of the defaults and is only for testing purposes
+    // defaults are given lower
+
 
 or
 
