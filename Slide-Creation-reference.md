@@ -97,6 +97,7 @@ or
                    ]);
 
 Default values:
+
       showAvatars: false
       showSlideControls: true
       showStatus: true
