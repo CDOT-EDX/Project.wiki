@@ -37,4 +37,20 @@ In order to initialize a slide, the following syntax can be used:
 
 or
 
-    var anySlide = new AVIATION.common.Slide({ options }, { slideContent }, { audioFiles });
+    var anySlide = new AVIATION.common.Slide({
+                     showAvatars: false,
+                     showSlideControls: true,
+                     showStatus: true,
+                     showCDontrols: true,
+                   },
+                   {
+                     title: "This is the first title that appears",
+                     html: "This is the html inside the slide <b>that can be used</b>",
+                     audio: 0 // reference to which audio it should be init with
+                     second: 1 // which second of the audio should trigger this to appear 
+                   },
+                   [ 
+                     "firstAudio", // no extension necessary
+                                   // all of the possible extensions will be created automatically
+                     "secondAudio",
+                   ]);
