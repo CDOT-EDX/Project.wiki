@@ -41,7 +41,7 @@ or
                      showAvatars: false,
                      showSlideControls: true,
                      showStatus: true,
-                     showCDontrols: true,
+                     showControls: true,
                    },
                    {
                      title: "This is the first title that appears",
@@ -53,4 +53,5 @@ or
                      "firstAudio", // no extension necessary
                                    // all of the possible extensions will be created automatically
                      "secondAudio",
+                     "anyAudio"
                    ]);
