@@ -1,4 +1,8 @@
-`Slide class properties:`
+Slide class methods:
+
+
+
+Slide class properties:
 
     type
         (string) - simple/highlights)
