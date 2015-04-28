@@ -32,6 +32,9 @@
     
 
 In order to initialize a slide, the following syntax can be used:
+
     var anySlide = new AVIATION.common.Slide();
+
 or
+
     var anySlide = new AVIATION.common.Slide({ options }, { slideContent }, { audioFiles });
