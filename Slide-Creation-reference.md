@@ -103,4 +103,6 @@ Default values:
       showStatus: true
       showControls: true
       showBorder: true
+      autoplay: true
+
     
