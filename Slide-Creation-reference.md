@@ -10,7 +10,10 @@
         showBorder
     activeIndex
         (integer which keeps track of the active audio of the slide)
-    slideContent
+    slideContent (object array)
+        title (string array)
+        content (string array)
+        classes (string array)
         ...
     audioFiles
         (string array)
