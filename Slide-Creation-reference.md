@@ -1,5 +1,28 @@
 Slide class methods:
-
+    
+    constructor
+    _initSimple()
+    buildTitle()
+    buildAvatars()
+    buildContent()
+    buildSlideControls()
+    insertLineBreak(parent)
+    buildSlideAudios()
+    buildStatusBar()
+    buildCourseControls()
+    activateTimer()
+    resetTimer()
+    playCurrent()
+    pauseCurrent()
+    playPrevious()
+    playNext()
+    replayAll()
+    replayCurrent()
+    buttonOnClickEvents()
+    initButtonEvents()
+    initAudioEvents()
+    initAudioContentEvents()
+    checkSlideControlButtons()
 
 
 Slide class properties:
