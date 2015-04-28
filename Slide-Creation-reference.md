@@ -95,3 +95,11 @@ or
                      "secondAudio",
                      "anyAudio"
                    ]);
+
+Default values:
+      showAvatars: false
+      showSlideControls: true
+      showStatus: true
+      showControls: true
+      showBorder: true
+    
