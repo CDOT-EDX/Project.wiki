@@ -28,7 +28,7 @@
         courseControls
             back
             continue
-    timer
+    _timer // keeps track of the autoplay (no need to configure this variable)
     
 
 In order to initialize a slide, the following syntax can be used:
