@@ -62,6 +62,7 @@ Slide class properties:
         courseControls
             back
             continue
+        statusBar
     _timer // keeps track of the autoplay (no need to configure this variable)
     
 
