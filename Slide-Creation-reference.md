@@ -64,6 +64,7 @@ Slide class properties:
             continue
         statusBar
     _timer // keeps track of the autoplay (no need to configure this variable)
+    slideTimer // keeps track of available time for student to complete a task
     
 
 In order to initialize a slide, the following syntax can be used:
