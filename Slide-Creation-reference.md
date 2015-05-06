@@ -85,8 +85,8 @@ or
                    {
                      title: "This is the first title that appears",
                      html: "This is the html inside the slide <b>that can be used</b>",
-                     audio: 0 // reference to which audio it should be init with
-                     second: 1 // which second of the audio should trigger this to appear,
+                     audio: 0, // reference to which audio it should be init with
+                     second: 1, // which second of the audio should trigger this to appear,
                      callback: function(){} // a piece of custom code that you want to execute possibly
                      // we can use this for animating the svgs or any other actions that require code
                      // it will be executed on that second of that audio
