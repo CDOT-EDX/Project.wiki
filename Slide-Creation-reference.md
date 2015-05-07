@@ -38,9 +38,11 @@ Slide class properties:
     activeIndex
         (integer which keeps track of the active audio of the slide)
     slideContent (object array)
-        title (string array)
-        content (string array)
-        classes (string array)
+        title (string/html)
+        content (string/html)
+        classes (string)
+        second (integer)
+        audio (integer starting at index 0)
         ...
     audioFiles
         (string array)
