@@ -30,6 +30,7 @@ Slide class properties:
     type
         (string) - simple/highlights)
     options
+        development (if running inside a devstack, set to true)
         showAvatars
         showSlideContros
         showStatus
