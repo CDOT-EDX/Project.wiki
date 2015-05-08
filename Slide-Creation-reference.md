@@ -1,3 +1,4 @@
+This wiki page is still being edited along with the development process...
 Slide class methods:
     
     constructor()
@@ -21,9 +22,15 @@ Slide class methods:
     buttonOnClickEvents()
     initButtonEvents()
     initAudioEvents()
-    initAudioContentEvents()
     checkSlideControlButtons()
-
+    activateTimer( seconds, isAuto )
+    initCourseButtonEvents()
+    initAudioEvents()
+    checkSlideControlPlayButtons( action );
+    setStatus ( action ) - set status bar depending on action: play, pause, or display the actual "action"
+    activateSlide()
+    resetSlide()
+    redirectToPage( pageId ) - use instead of "jump_to_id"
 
 Slide class properties:
 
