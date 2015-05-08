@@ -54,7 +54,7 @@ Slide class properties:
         content - can include any custom html if needed
             html (string/html)
             classes (string array)
-            action (string) - available actions: remove, replace, append *append is default*
+            action (string) - available actions: remove, replace, append **replace is default**
         //classes (string)
         image 
             classes (string array)
