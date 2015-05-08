@@ -1,4 +1,5 @@
 This wiki page is still being edited along with the development process...
+
 Slide class methods:
     
     constructor()
