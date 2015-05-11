@@ -4,7 +4,7 @@ Slide class methods:
     
     constructor()
     _initSimple()
-    buildTitle( parent, content, callback, clearAll)
+    buildTitle( parent, content, callback, clearTitle)
     buildAvatars()
     buildContent( correctAudio, index, outerIndex, clearContent )
     buildSlideControls()
