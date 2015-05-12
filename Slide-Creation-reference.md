@@ -40,7 +40,7 @@ Slide class properties:
     options
         development (if running inside a devstack, set to true)
         showAvatars
-        showSlideContros
+        showSlideControls
         showStatus
         showControls
         showBorder
