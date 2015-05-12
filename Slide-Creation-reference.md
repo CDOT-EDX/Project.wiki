@@ -87,6 +87,8 @@ Slide class properties:
         statusBar
     _timer // keeps track of the autoplay (no need to configure this variable)
     slideTimer // keeps track of available time for student to complete a task
+    availableAvatars (key : value pairs of string) // detailed description in defaults
+        
     
 
 In order to initialize a slide, the following syntax can be used:
@@ -128,5 +130,10 @@ Default values:
       showControls: true
       showBorder: true
       autoplay: true
-
+      availableAvatars: {
+          "openTom"  : "someimage.png",
+          "openJane" : "someimage.png",
+          "closeTom" : "anotherimage.png",
+          "closeJane": "anotherimage.png",
+      }
     
