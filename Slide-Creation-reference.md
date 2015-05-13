@@ -102,26 +102,57 @@ In order to initialize a slide, the following syntax can be used:
 or
 
     var anySlide = new AVIATION.common.Slide({
-                     showAvatars: false,
-                     showSlideControls: true,
-                     showStatus: true,
-                     showControls: true,
-                   },
-                   [{
-                     title: "This is the first title that appears",
-                     html: "This is the html inside the slide <b>that can be used</b>",
-                     audio: 0, // reference to which audio it should be init with
-                     second: 1, // which second of the audio should trigger this to appear,
-                     callback: function(){} // a piece of custom code that you want to execute possibly
-                     // we can use this for animating the svgs or any other actions that require code
-                     // it will be executed on that second of that audio
-                   }],
-                   [ 
-                     "firstAudio", // no extension necessary
-                                   // all of the possible extensions will be created automatically
-                     "secondAudio",
-                     "anyAudio"
-                   ]);
+                 showAvatars: false,
+                 showSlideControls: true,
+                 showStatus: true,
+                 showControls: true,
+                 development: true,
+               },
+               [{
+                 title: { html: "This is the first title that appears" },
+                 content: { html: "This is the html inside the slide <b>that can be used</b>" },
+                 audio: 0, // reference to which audio it should be init with
+                 second: 1, // which second of the audio should trigger this to appear,
+                 callback: function(){ console.log("callback executed for first one!"); return 0;}// a piece of custom code that you want to execute possibly
+                 // we can use this for animating the svgs or any other actions that require code
+                 // it will be executed on that second of that audio
+               },
+               {
+                 title: { html: "This title is at the beginning of second audio"},
+                 content: { html: "This is also the content for the beginning" },
+                 // notice that we have no content... will it be erased?
+                 audio: 1,
+                 // notice no seconds.. should change content at beginning of audio
+                 // and run callback at end
+                 callback: function(){ console.log("this callback is at the end of 2nd audio");}
+               },
+               {
+                 title: {html: "This title is beginning of third audio"},
+                 audio: 2
+               },
+               {
+                 content: { html: "Add this content to that title in 2nd second"},
+                 audio: 2,
+                 second: 2
+               },
+               {
+                 content: {html: "And change to this content on the 5th second"},
+                 audio: 2,
+                 second: 5
+               },
+               {
+                 content: {html: "And add this content on the 10th second", action: "append" },
+                 audio: 2,
+                 second: 10
+               }],
+               [ 
+                 "//online.cdot.senecacollege.ca:25080/aviation/audios/M01S02_Slide2_Tom.mp3",
+                 "//online.cdot.senecacollege.ca:25080/aviation/audios/M01S02_Slide2_Tom.mp3",
+                 "//online.cdot.senecacollege.ca:25080/aviation/audios/M01S02_Slide2_Tom.mp3" // no extension necessary
+                               // all of the possible extensions will be created automatically
+               ]);
+
+      	anySlide.constructor();
 
 Default values:
 
