@@ -6,7 +6,7 @@ Slide class methods:
     _initSimple()
     buildTitle( parent, content, callback, clearTitle)
     buildSlide()
-    buildAvatars()
+    buildAvatars(buildLeft, buildRight)
     buildContent( correctAudio, index, outerIndex, clearContent )
     buildSlideControls()
     insertLineBreak(parent)
