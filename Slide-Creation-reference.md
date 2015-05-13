@@ -60,6 +60,7 @@ Slide class properties:
             avatar (object)
                 type (string) - available avatars: [open, close, ...]
                 position - left / right / hide
+                character - Tom / Jane
         //classes (string)
         image 
             classes (string array)
