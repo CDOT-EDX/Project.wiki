@@ -57,7 +57,9 @@ Slide class properties:
             html (string/html)
             classes (string array)
             action (string) - available actions: remove, replace, append **replace is default**
-            avatar (string) - available avatars: [open, close, ...]
+            avatar (object)
+                type (string) - available avatars: [open, close, ...]
+                position - left / right / hide
         //classes (string)
         image 
             classes (string array)
