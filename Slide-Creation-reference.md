@@ -5,6 +5,7 @@ Slide class methods:
     constructor()
     _initSimple()
     buildTitle( parent, content, callback, clearTitle)
+    buildSlide()
     buildAvatars()
     buildContent( correctAudio, index, outerIndex, clearContent )
     buildSlideControls()
@@ -95,7 +96,7 @@ In order to initialize a slide, the following syntax can be used:
 
     var anySlide = new AVIATION.common.Slide();
     // this uses all of the defaults and should be used for testing purposes only
-    // defaults are given lower
+    // defaults are given below
 
 
 or
