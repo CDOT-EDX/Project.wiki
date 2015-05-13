@@ -148,7 +148,7 @@ or
                [ 
                  "//online.cdot.senecacollege.ca:25080/aviation/audios/M01S02_Slide2_Tom.mp3",
                  "//online.cdot.senecacollege.ca:25080/aviation/audios/M01S02_Slide2_Tom.mp3",
-                 "//online.cdot.senecacollege.ca:25080/aviation/audios/M01S02_Slide2_Tom.mp3" // no extension necessary
+                 "//online.cdot.senecacollege.ca:25080/aviation/audios/M01S02_Slide2_Tom" // no extension necessary
                                // all of the possible extensions will be created automatically
                ]);
 
