@@ -166,9 +166,13 @@ Default values:
       showBorder: true
       autoplay: true
       avatars: {
-          "openTom"  : "someimage.png",
-          "openJane" : "someimage.png",
-          "closeTom" : "anotherimage.png",
-          "closeJane": "anotherimage.png",
+          tom: {
+              open: "tomOpen.png",
+              close: "tompClose.png"
+          },
+          jane: {
+              open: "janeOpen.png"
+              close: "janeClose.png"
+          }
       }
     
