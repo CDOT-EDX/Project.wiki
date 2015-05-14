@@ -55,7 +55,8 @@ Slide class properties:
         title - can include any custom html if needed
             html (string/html)
             classes (string array)
-            action (string) - available actions: remove
+            action (string) - available actions: remove 
+            ** if a title is sent in without an action, the default action will be **replace**
         content - can include any custom html if needed
             html (string/html)
             classes (string array)
