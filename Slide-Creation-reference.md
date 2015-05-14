@@ -48,19 +48,18 @@ Slide class properties:
     activeIndex
         (integer which keeps track of the active audio of the slide)
     slideContent (object array)
+        avatar (object array)
+            type (string) - available avatars: [open, close, ...]
+            position - left / right / hide
+            character - Tom / Jane
         title - can include any custom html if needed
             html (string/html)
             classes (string array)
             action (string) - available actions: remove
-            avatar (string) - available avatars: [open, close, ...]
         content - can include any custom html if needed
             html (string/html)
             classes (string array)
             action (string) - available actions: remove, replace, append **replace is default**
-            avatar (object array)
-                type (string) - available avatars: [open, close, ...]
-                position - left / right / hide
-                character - Tom / Jane
         //classes (string)
         image 
             classes (string array)
