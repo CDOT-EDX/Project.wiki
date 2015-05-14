@@ -91,7 +91,7 @@ Slide class properties:
         statusBar
     _timer // keeps track of the autoplay (no need to configure this variable)
     slideTimer // keeps track of available time for student to complete a task
-    availableAvatars (key : value pairs of string) // detailed description in defaults
+    avatars (key : value pairs of string) // detailed description in defaults
         
     
 
@@ -165,7 +165,7 @@ Default values:
       showControls: true
       showBorder: true
       autoplay: true
-      availableAvatars: {
+      avatars: {
           "openTom"  : "someimage.png",
           "openJane" : "someimage.png",
           "closeTom" : "anotherimage.png",
