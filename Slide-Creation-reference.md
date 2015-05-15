@@ -106,18 +106,18 @@ In order to initialize a slide, the following syntax can be used:
 or
 
     <!-- SLIDE HTML TEMPLATE FOR TWO AVATAR -->
-<script src="/static/popcorn-complete.min.js"></script>
-<script src="/static/mobile-detect.min.js"></script>
-<script src="/static/createSlide.js"></script>
-<link rel="stylesheet" type="text/css" href="/static/custom.css">
+    <script src="/static/popcorn-complete.min.js"></script>
+    <script src="/static/mobile-detect.min.js"></script>
+    <script src="/static/createSlide.js"></script>
+    <link rel="stylesheet" type="text/css" href="/static/custom.css">
 
-<!-- START SLIDE HTML -->
-<div id="slideContainer" class="cdot_bg container-fluid">
-</div>
+    <!-- START SLIDE HTML -->
+    <div id="slideContainer" class="cdot_bg container-fluid">
+    </div>
 
-<script>
+    <script>
 	$( document ).ready(function() {
-      var anySlide = new AVIATION.common.Slide({
+          var anySlide = new AVIATION.common.Slide({
                  showAvatars: true,
                  showSlideControls: true,
                  showStatus: true,
@@ -183,8 +183,8 @@ or
       	console.log("trying to create new slide");
       	console.log(anySlide);
       	anySlide.constructor();
-    });
-</script>
+        });
+    </script>
 
 Default values:
 
