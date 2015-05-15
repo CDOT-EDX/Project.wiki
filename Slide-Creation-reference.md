@@ -171,7 +171,7 @@ Default values:
               close: "tompClose.png"
           },
           jane: {
-              open: "janeOpen.png"
+              open: "janeOpen.png",
               close: "janeClose.png"
           }
       }
