@@ -105,14 +105,37 @@ In order to initialize a slide, the following syntax can be used:
 
 or
 
-    var anySlide = new AVIATION.common.Slide({
-                 showAvatars: false,
+    <!-- SLIDE HTML TEMPLATE FOR TWO AVATAR -->
+<script src="/static/popcorn-complete.min.js"></script>
+<script src="/static/mobile-detect.min.js"></script>
+<script src="/static/createSlide.js"></script>
+<link rel="stylesheet" type="text/css" href="/static/custom.css">
+
+<!-- START SLIDE HTML -->
+<div id="slideContainer" class="cdot_bg container-fluid">
+</div>
+
+<script>
+	$( document ).ready(function() {
+      var anySlide = new AVIATION.common.Slide({
+                 showAvatars: true,
                  showSlideControls: true,
                  showStatus: true,
                  showControls: true,
                  development: true,
                },
                [{
+                 avatar: 
+                 [{
+                   type: "close",
+                   position: "left",
+                   character: "jane",
+                 },
+                 {
+                   type: "open",
+                   position: "right",
+                   character: "tom"
+                 }],
                  title: { html: "This is the first title that appears" },
                  content: { html: "This is the html inside the slide <b>that can be used</b>" },
                  audio: 0, // reference to which audio it should be init with
@@ -147,16 +170,21 @@ or
                {
                  content: {html: "And add this content on the 10th second", action: "append" },
                  audio: 2,
-                 second: 10
+                 second: 10,
+                 image: { src: "//online.cdot.senecacollege.ca:25080/aviation/img/tomOpen.png"}
                }],
                [ 
                  "//online.cdot.senecacollege.ca:25080/aviation/audios/M01S02_Slide2_Tom.mp3",
                  "//online.cdot.senecacollege.ca:25080/aviation/audios/M01S02_Slide2_Tom.mp3",
-                 "//online.cdot.senecacollege.ca:25080/aviation/audios/M01S02_Slide2_Tom" // no extension necessary
+                 "//online.cdot.senecacollege.ca:25080/aviation/audios/M01S02_Slide2_Tom.mp3" // no extension necessary
                                // all of the possible extensions will be created automatically
                ]);
-
+      
+      	console.log("trying to create new slide");
+      	console.log(anySlide);
       	anySlide.constructor();
+    });
+</script>
 
 Default values:
 
