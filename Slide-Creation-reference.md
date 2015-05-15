@@ -2,6 +2,7 @@ This wiki page is still being edited along with the development process...
 
 Slide class methods:
     
+    new Slide(options, slideContent, audioFiles)
     constructor()
     _initSimple()
     buildTitle( parent, content, callback, clearTitle)
