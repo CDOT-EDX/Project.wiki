@@ -41,11 +41,13 @@ Slide class properties:
         (string) - simple/highlights)
     options
         development (if running inside a devstack, set to true)
-        showAvatars
-        showSlideControls
-        showStatus
-        showControls
-        showBorder
+        showAvatars (boolean)
+        showSlideControls (boolean)
+        showStatus (boolean)
+        showControls (boolean)
+        showBorder (boolean)
+        continueId (string)
+        backId (string) - not working yet
     activeIndex
         (integer which keeps track of the active audio of the slide)
     slideContent (object array)
