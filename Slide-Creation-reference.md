@@ -41,6 +41,7 @@ Slide class properties:
         (string) - simple/highlights)
     options
         development (if running inside a devstack, set to true)
+        autoplay (boolean)
         showAvatars (boolean)
         showSlideControls (boolean)
         showStatus (boolean)
@@ -48,6 +49,7 @@ Slide class properties:
         showBorder (boolean)
         continueId (string)
         backId (string) - not working yet
+        noAudio (boolean)
     activeIndex
         (integer which keeps track of the active audio of the slide)
     slideContent (object array)
@@ -206,4 +208,5 @@ Default values:
               close: "janeClose.png"
           }
       }
+      noAudio: false
     
