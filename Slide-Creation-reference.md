@@ -50,6 +50,8 @@ Slide class properties:
         continueId (string)
         backId (string) - not working yet
         noAudio (boolean)
+        enableHighlights (boolean)
+        hiddenHighlights (boolean)
     activeIndex
         (integer which keeps track of the active audio of the slide)
     slideContent (object array)
