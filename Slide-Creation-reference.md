@@ -11,7 +11,7 @@ Slide class methods:
     buildContent( correctAudio, index, outerIndex, clearContent )
     buildSlideControls()
     insertLineBreak(parent)
-    buildSlideAudios()
+    buildSlideAudios(modalAudios)
     buildStatusBar()
     buildCourseControls()
     activateTimer()
