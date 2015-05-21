@@ -11,7 +11,7 @@ Slide class methods:
     buildContent( correctAudio, index, outerIndex, clearContent )
     buildSlideControls()
     insertLineBreak(parent)
-    buildSlideAudios(modalAudios)
+    buildSlideAudios(modalAudios, parent, modalIndex)
     buildStatusBar()
     buildCourseControls()
     activateTimer()
@@ -81,6 +81,9 @@ Slide class properties:
         (Popcorn obj array / html audio element array)
     slideHasListened
         (bool array)
+    modalData (Modal obj array)
+        modalAudios (Popcorn obj array)
+        modalHasListened (bool array)
     slideElements
         content
             title ("#slideTitle")
