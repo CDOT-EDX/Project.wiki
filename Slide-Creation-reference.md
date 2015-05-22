@@ -111,7 +111,7 @@ Slide class properties:
         audio
         second
         callback
-    modals (modal obj array)
+    highlights (modal obj array)
         id
         name
         image
