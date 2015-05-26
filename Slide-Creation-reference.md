@@ -14,6 +14,8 @@ Slide class methods:
     buildSlideAudios(modalAudios, parent, modalIndex)
     buildStatusBar()
     buildCourseControls()
+    buildHighlights(modalHighlight)
+    buildModals()
     activateTimer()
     resetTimer()
     playCurrent()
