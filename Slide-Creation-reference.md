@@ -122,9 +122,9 @@ Slide class properties:
         width
         height
         border
-        callback
         audio
         second
+        callback
     modalButtons
         callback (action)
         title
