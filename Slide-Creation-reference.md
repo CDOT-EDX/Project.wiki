@@ -99,6 +99,7 @@ Slide class properties:
             back
             continue
         statusBar
+        highlightElements (jquery object array)
     _timer // keeps track of the autoplay (no need to configure this variable)
     slideTimer // keeps track of available time for student to complete a task
     avatars (key : value pairs of string) // detailed description in defaults
