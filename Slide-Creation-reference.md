@@ -116,7 +116,6 @@ Slide class properties:
         id
         name
         image
-        audio
         modalAudio
         top
         left
@@ -124,6 +123,8 @@ Slide class properties:
         height
         border
         callback
+        audio
+        second
     modalButtons
         callback (action)
         title
