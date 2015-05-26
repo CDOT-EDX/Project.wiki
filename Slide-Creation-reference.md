@@ -251,4 +251,6 @@ Default values:
           }
       }
       noAudio: false
-    
+      highlights: [
+
+      ]
