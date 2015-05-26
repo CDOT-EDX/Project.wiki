@@ -70,13 +70,14 @@ Slide class properties:
             html (string/html)
             classes (string array)
             action (string) - available actions: remove, replace, append **replace is default**
-            callback // (should move callback outside into slideContent instead of here?)
+
         //classes (string)
         image 
             classes (string array)
             src (string)
         second (integer)
         audio (integer starting at index 0)
+        callback (custom function to call at end of audio or on specified second)
         highlights (integer array specifying the index/indices of highlight(s) to show)
 /************************************************
         modalHighlights (highlights objs 2D array)
