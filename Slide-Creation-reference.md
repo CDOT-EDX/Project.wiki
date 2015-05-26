@@ -76,6 +76,34 @@ Slide class properties:
             src (string)
         second (integer)
         audio (integer starting at index 0)
+        modalHighlights (highlights objs 2D array)
+            top
+            left
+            width
+            height
+            border
+            audio
+            second
+            callback
+            highlights (modal obj array)
+            id
+            name
+            image
+            modalAudio
+            top
+            left
+            width
+            height
+            border
+            audio
+            second
+            onclick
+            //callback
+        modalButtons
+            callback (action)
+            title
+            relatedHighlight / or related instrument if we only working with instruments
+            // back to instrument
         ...
     audioFiles
         (string array)
@@ -105,34 +133,6 @@ Slide class properties:
     _timer // keeps track of the autoplay (no need to configure this variable)
     slideTimer // keeps track of available time for student to complete a task
     avatars (key : value pairs of string) // detailed description in defaults
-    modalHighlights (highlights objs 2D array)
-        top
-        left
-        width
-        height
-        border
-        audio
-        second
-        callback
-    highlights (modal obj array)
-        id
-        name
-        image
-        modalAudio
-        top
-        left
-        width
-        height
-        border
-        audio
-        second
-        onclick
-        //callback
-    modalButtons
-        callback (action)
-        title
-        relatedHighlight / or related instrument if we only working with instruments
-        // back to instrument
 
 In order to initialize a slide, the following syntax can be used:
 
