@@ -79,7 +79,11 @@ Slide class properties:
         audio (integer starting at index 0)
         callback (custom function to call at end of audio or on specified second)
         highlights (integer array specifying the index/indices of highlight(s) to show, 
-                    OR object/integer array. see example for details)
+                    OR object/integer array)
+            index - highlight index that this applies to
+            onclick - function to execute on "click" event
+            *** or simply specify the index without any properties if there is no need for
+            *** onclick event. if a modal is present the onclick is mapped automatically
         
 
         ...
