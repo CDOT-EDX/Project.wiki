@@ -126,7 +126,8 @@ Slide class properties:
         border
         audio
         second
-        callback
+        onclick
+        //callback
     modalButtons
         callback (action)
         title
