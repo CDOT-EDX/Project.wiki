@@ -78,7 +78,9 @@ Slide class properties:
         second (integer)
         audio (integer starting at index 0)
         callback (custom function to call at end of audio or on specified second)
-        highlights (integer array specifying the index/indices of highlight(s) to show)
+        highlights (integer array specifying the index/indices of highlight(s) to show, 
+                    OR object/integer array. see example for details)
+        
 
         ...
     audioFiles
