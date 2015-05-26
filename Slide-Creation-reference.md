@@ -79,7 +79,7 @@ Slide class properties:
         audio (integer starting at index 0)
         callback (custom function to call at end of audio or on specified second)
         highlights (integer array specifying the index/indices of highlight(s) to show)
-/************************************************
+        /************************************************
         modalHighlights (highlights objs 2D array)
             top
             left
@@ -108,7 +108,7 @@ Slide class properties:
             title
             relatedHighlight / or related instrument if we only working with instruments
             // back to instrument
-**********************************/
+        **********************************/
         ...
     audioFiles
         (string array)
