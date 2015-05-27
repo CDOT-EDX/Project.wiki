@@ -146,6 +146,28 @@ Slide class properties:
             // back to instrument
         highlights
         **********************************/
+Default values:
+
+      showAvatars: false
+      showSlideControls: true
+      showStatus: true
+      showControls: true
+      showBorder: true
+      autoplay: true
+      avatars: {
+          tom: {
+              open: "tomOpen.png",
+              close: "tompClose.png"
+          },
+          jane: {
+              open: "janeOpen.png",
+              close: "janeClose.png"
+          }
+      }
+      noAudio: false
+      highlights: [
+
+      ]
 
 
 In order to initialize a slide, the following syntax can be used:
@@ -237,29 +259,6 @@ or
       	anySlide.constructor();
         });
     </script>
-
-Default values:
-
-      showAvatars: false
-      showSlideControls: true
-      showStatus: true
-      showControls: true
-      showBorder: true
-      autoplay: true
-      avatars: {
-          tom: {
-              open: "tomOpen.png",
-              close: "tompClose.png"
-          },
-          jane: {
-              open: "janeOpen.png",
-              close: "janeClose.png"
-          }
-      }
-      noAudio: false
-      highlights: [
-
-      ]
 
 
 Example with highlights:
