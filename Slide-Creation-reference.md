@@ -54,6 +54,7 @@ Slide class properties:
         noAudio (boolean)
         enableHighlights (boolean)
         hiddenHighlights (boolean)
+        enableModals (boolean)
     activeIndex
         (integer which keeps track of the active audio of the slide)
     slideContent (object array)
