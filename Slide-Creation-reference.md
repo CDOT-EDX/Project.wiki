@@ -260,3 +260,38 @@ Default values:
       highlights: [
 
       ]
+
+
+Example with highlights:
+
+    $( document ).ready(function() {
+      var anySlide = new AVIATION.common.Slide({
+                 showAvatars: false,
+                 showSlideControls: true,
+                 showStatus: true,
+                 showControls: true,
+                 development: true,
+                 enableHighlights: true,
+                 hiddenHighlights: false,
+               },
+               [{
+                 title: { html: "This slide has highlights (hopefully)" },
+                 image: { src: "/static/cessna_dashboardAll.png" },
+                 highlights: [0,1,{ index: 2, onclick: function(){ console.log("highlight onclick");} },{ index: 5, onclick: function(){ console.log("highlight callback");}}],
+                 audio: 0,
+                 callback: function(){ console.log("callback executed for first one!"); return 0;}
+               },
+               {
+                 title: { html: "This slide has less highlights" },
+                 image: { src: "/static/cessna_dashboardAll.png" },
+                 highlights: [0,{ index: 2, onclick: function(){ console.log("highlight onclick");} },5],
+                 audio: 0,
+                 second: 10,
+                 callback: function(){ console.log("callback executed for first one!"); return 0;}
+               }],
+               ["//online.cdot.senecacollege.ca:25080/aviation/audios/PlaceHolderTomLong.mp3"]);
+      
+      	console.log("trying to create new slide");
+      	console.log(anySlide);
+      	anySlide.constructor();
+    });
