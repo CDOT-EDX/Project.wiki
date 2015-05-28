@@ -14,7 +14,7 @@ Slide class methods:
     buildSlideAudios(modalAudios, parent, modalIndex)
     buildStatusBar()
     buildCourseControls()
-    buildHighlights(modalHighlight)
+    buildHighlights(index, modalHighlight)
     buildModals()
     activateTimer()
     resetTimer()
@@ -85,8 +85,6 @@ Slide class properties:
             onclick - function to execute on "click" event
             *** or simply specify the index without any properties if there is no need for
             *** onclick event. if a modal is present the onclick is mapped automatically
-        
-
         ...
     audioFiles
         (string array)
@@ -146,6 +144,19 @@ Slide class properties:
             relatedHighlight / or related instrument if we only working with instruments
             // back to instrument
         highlights
+            id
+            orderNumber
+            //name
+            top
+            left
+            width
+            height
+            border
+        modals
+            id
+            name
+
+
         **********************************/
 Default values:
 
