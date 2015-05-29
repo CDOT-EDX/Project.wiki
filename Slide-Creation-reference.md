@@ -50,7 +50,7 @@ Slide class properties:
         showControls (boolean)
         showBorder (boolean)
         continueId (string)
-        backId (string) - not working yet
+        backId (string)
         noAudio (boolean)
         enableHighlights (boolean)
         hiddenHighlights (boolean)
