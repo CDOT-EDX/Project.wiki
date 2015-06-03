@@ -5,7 +5,7 @@ Slide class methods:
     new Slide(options, slideContent, audioFiles)
     constructor()
     _initSimple()
-    buildTitle( parent, content, callback, clearTitle)
+    buildHeader( parent, content, callback, clearTitle)
     buildSlide()
     buildAvatars(parent, avatar, callback)
     buildContent( correctAudio, index, outerIndex, clearContent )
