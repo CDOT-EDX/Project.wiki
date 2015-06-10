@@ -13,6 +13,7 @@ Slide class methods:
     insertLineBreak(parent)
     buildSlideAudios(modalAudios, parent, modalIndex)
     buildStatusBar()
+    buildFooter()
     buildCourseControls()
     buildHighlights(index, modalHighlight)
     buildModals()
