@@ -3,6 +3,8 @@ This wiki page is still being edited along with the development process...
 Slide class methods:
     
     new Slide(options, slideContent, audioFiles)
+    create( options )
+    destroy()
     constructor()
     _initSimple()
     buildHeader( parent, content, callback, clearTitle)
